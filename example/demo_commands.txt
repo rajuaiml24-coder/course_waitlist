@@ -1,0 +1,28 @@
+status
+register alice IT-BASICS
+register bob IT-BASICS
+register carol IT-BASICS
+register dave IT-BASICS
+register erin
+enroll alice
+enroll bob
+enroll carol
+enroll dave
+enroll alice
+enroll carol
+enroll erin
+complete erin IT-BASICS
+enroll erin
+revoke carol IT-BASICS
+status
+drop alice
+status
+drop alice
+drop erin
+enroll alice
+cancel alice
+enroll
+enroll bad!id
+enroll ghost
+
+status

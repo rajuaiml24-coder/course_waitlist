@@ -1,0 +1,41 @@
+# Dart / pub generated artifacts
+.dart_tool/
+.pub-cache/
+.pub/
+build/
+coverage/
+doc/api/
+*.exe
+*.aot
+*.dill
+*.snapshot
+
+# IDE files
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# AI tool configuration
+.claude/
+
+# Credentials and environment files
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+credentials*.json
+secrets*.json
+
+# Assessment documents (must not be committed)
+*.pdf
+
+# Miscellaneous
+*.log
+*.swp
+.DS_Store
+Thumbs.db
